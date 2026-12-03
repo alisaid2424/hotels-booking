@@ -3,7 +3,7 @@ import RoomForm from "../_components/RoomForm";
 
 const AddRoomPage = () => {
   return (
-    <>
+    <section>
       <Title
         align="left"
         font="outfit"
@@ -12,7 +12,7 @@ const AddRoomPage = () => {
       />
 
       <RoomForm />
-    </>
+    </section>
   );
 };
 

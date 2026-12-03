@@ -124,11 +124,11 @@ const RoomForm = ({ room }: { room?: Room }) => {
     <Form {...form}>
       <form
         onSubmit={handleSubmit(submitForm)}
-        className="flex flex-col gap-5 mt-5 pb-10"
+        className="flex flex-col space-y-1.5 sm:space-y-4 min-h-screen mt-1 sm:mt-3"
       >
         <p className="font-medium">Images</p>
 
-        <div className="grid grid-cols-2 sm:flex flex-wrap gap-4">
+        <div className="grid grid-cols-2 sm:flex flex-wrap gap-1.5 sm:gap-3">
           {images.map((img, index) => (
             <label key={index}>
               <Image
@@ -138,9 +138,9 @@ const RoomForm = ({ room }: { room?: Room }) => {
                     : (img ?? "/uploadArea.svg")
                 }
                 alt={`roomImage-${index + 1}`}
-                width={300}
-                height={300}
-                className="sm:max-w-32 h-20 object-cover cursor-pointer"
+                width={200}
+                height={200}
+                className="sm:max-w-32 max-sm:h-[70px] h-20 object-cover cursor-pointer"
               />
 
               <input
@@ -162,7 +162,7 @@ const RoomForm = ({ room }: { room?: Room }) => {
           <p className="text-red-500 text-sm">{errors.images.message}</p>
         )}
 
-        <div className="flex max-sm:flex-col sm:items-center gap-4 mt-4">
+        <div className="flex max-sm:flex-col sm:items-center gap-1.5 sm:gap-3">
           <div className="sm:max-w-48 w-full">
             <SelectWithLabel<SchemaType>
               fieldTitle="Room Type"
@@ -194,9 +194,9 @@ const RoomForm = ({ room }: { room?: Room }) => {
           </div>
         </div>
 
-        <p className="mt-4 font-medium">Amenities</p>
+        <p className="font-medium">Amenities</p>
 
-        <div className="flex flex-col gap-2 max-w-sm">
+        <div className="flex flex-col space-y-1.5 sm:space-y-3 max-w-sm">
           {(Object.keys(amenities) as (keyof typeof amenities)[]).map(
             (amenity) => (
               <CheckboxWithLabel<SchemaType>
@@ -216,7 +216,7 @@ const RoomForm = ({ room }: { room?: Room }) => {
           size="lg"
           disabled={isPending}
           type="submit"
-          className="mt-8 w-fit"
+          className="w-fit !mt-5"
         >
           {isPending ? (
             <>

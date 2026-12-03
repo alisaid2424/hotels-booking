@@ -26,10 +26,10 @@ const Hero = async () => {
           <p className="bg-[#49B9FF]/50 px-3.5 py-1 rounded-full w-fit mx-auto sm:mx-0">
             The Ultimate Hotel Experience
           </p>
-          <h1 className="font-playfair text-2xl md:text-5xl xl:text-[56px] md:leading-[56px] font-bold md:font-extrabold my-4 max-w-xl">
+          <h1 className="font-playfair max-sm:max-w-md text-2xl md:text-5xl xl:text-[56px] md:leading-[56px] font-bold md:font-extrabold my-5 max-w-xl">
             Discover Your Perfect Gateway Destination
           </h1>
-          <p className="text-sm md:text-base max-w-md">
+          <p className="hidden sm:block text-sm md:text-base max-w-md">
             Unparalleled luxury and comfort await at the world&apos;s most
             exclusive hotels and resorts. Start your journey today.
           </p>

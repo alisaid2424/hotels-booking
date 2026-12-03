@@ -20,7 +20,7 @@ const AdminSidebar = () => {
   };
 
   return (
-    <div className="md:w-64 w-16 border-r min-h-screen text-base border-gray-300 pt-4 flex flex-col">
+    <div className="w-16 md:w-48 lg:w-64  border-r text-base border-gray-300 flex flex-col overflow-hidden">
       {tabs.map(({ title, href, icon: Icon }) => {
         const isActive = isActiveTab(href);
 

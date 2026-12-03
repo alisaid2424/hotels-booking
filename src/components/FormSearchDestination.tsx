@@ -80,7 +80,7 @@ const FormSearchDestination = ({ cities }: { cities: string[] }) => {
       animate={{ y: 0 }}
       transition={{ duration: 0.8, delay: 0.2 }}
       onSubmit={onSearch}
-      className="bg-white text-gray-500 rounded-lg px-6 py-4 mt-8 flex flex-col md:flex-row max-md:items-start gap-4 max-md:mx-auto"
+      className="bg-white text-gray-500 rounded-lg px-6 py-4 mt-8 flex flex-col md:flex-row gap-4 "
     >
       <div className="flex-1 w-full">
         <div className="flex items-center gap-2">

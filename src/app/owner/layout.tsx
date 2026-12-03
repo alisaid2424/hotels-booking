@@ -3,13 +3,11 @@ import AdminSidebar from "./_components/AdminSidebar";
 
 const AdminLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col h-screen overflow-hidden">
       <AdminNavbar />
       <div className="flex w-full overflow-hidden">
         <AdminSidebar />
-        <div className="flex-1 overflow-x-auto p-4 pt-10 md:px-10">
-          {children}
-        </div>
+        <div className="flex-1 overflow-auto px-4 py-8 md:p-10">{children}</div>
       </div>
     </div>
   );

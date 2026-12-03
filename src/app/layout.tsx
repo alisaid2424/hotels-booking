@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Playfair_Display } from "next/font/google";
 import { ClerkProvider } from "@clerk/nextjs";
 import "./globals.css";
-import Footer from "@/components/Footer";
 import { Toaster } from "@/components/ui/toaster";
-import Navbar from "@/components/Navbar";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -43,11 +41,15 @@ export default function RootLayout({
         />
       </head>
       <body className={`${outfit.variable} ${playfair.variable} antialiased`}>
-        <ClerkProvider>
-          <Navbar />
+        <ClerkProvider
+          appearance={{
+            variables: {
+              colorPrimary: "#F97415",
+            },
+          }}
+        >
           <Toaster />
-          <main className="min-h-screen">{children}</main>
-          <Footer />
+          {children}
         </ClerkProvider>
       </body>
     </html>
